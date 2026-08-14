@@ -39,6 +39,7 @@ Allow list Face
 @@||lm.facebook.com^$important
 @@||media4.giphy.com^$important
 @@||l.facebook.com^$important
+@@||bbc.in^$important
 #
 ##############################################################
 #
