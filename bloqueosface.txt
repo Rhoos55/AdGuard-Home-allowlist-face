@@ -41,6 +41,7 @@ Allow list Face
 @@||l.facebook.com^$important
 @@||bbc.in^$important
 @@||trib.al^$important
+@@||l.euronews.com^$important
 #
 ##############################################################
 #
